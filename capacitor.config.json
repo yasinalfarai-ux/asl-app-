@@ -1,0 +1,11 @@
+{
+  "appId": "com.aslalarab.raqaba",
+  "appName": "أصل العرب رقابة",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
